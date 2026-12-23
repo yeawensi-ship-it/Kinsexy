@@ -30,8 +30,9 @@ STAFF_ROLE_ID = 1468249091481010197  # Using same role as bypass for staff
 
 # Hardcoded whitelisted users (these users are immune to all security features)
 WHITELISTED_USERS: Set[int] = {
-    1394753272492851322,  # User 1
-    1338442983061721201   # User 2
+    1394753272492851322, 
+    1338442983061721201,
+    1340158400394170519
 }
 
 # --- RATE LIMIT CONFIGURATION ---
